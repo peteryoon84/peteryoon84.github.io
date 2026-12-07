@@ -266,7 +266,7 @@ textarea{min-height:88px;resize:vertical}
  let bgState = 'off';
  const bgImg = () => {
   if (bgState === 'img') return;
-  bgState = 'img'; bgv.remove();
+  bgState = 'img'; try { bgv.pause(); bgv.removeAttribute('src'); bgv.load(); } catch (e) {} bgv.remove();
   const im = new Image(); im.className = 'art mv'; im.alt = ''; im.setAttribute('aria-hidden', 'true'); im.decoding = 'async';
   im.onload = () => requestAnimationFrame(() => im.classList.add('on'));
   im.src = BGW;
@@ -274,13 +274,18 @@ textarea{min-height:88px;resize:vertical}
  };
  const loadBg = async () => {
   if (navigator.connection && navigator.connection.saveData) return;
+  /* 12/07 2차: 아이폰은 재생 전엔 영상을 안 읽어 loadedmetadata 를 기다리면 멈춤 → 먼저 play(), 6초 안에 안 돌면 움직이는 WebP */
+  let done = false, t = 0;
+  const give = () => { if (done) return; done = true; clearTimeout(t); bgImg(); };
   try {
-   await new Promise((ok, no) => { bgv.addEventListener('loadedmetadata', ok, { once: true }); bgv.addEventListener('error', no, { once: true }); bgv.preload = 'auto'; bgv.src = BG; });
-   bgv.currentTime = BG_AT;
-   bgv.addEventListener('playing', () => setTimeout(() => bgv.classList.add('on'), 80), { once: true });
-   await bgv.play();
-   bgState = 'video';
-  } catch (e) { bgImg(); }
+   bgv.muted = true; bgv.defaultMuted = true; bgv.playsInline = true; bgv.setAttribute('webkit-playsinline', ''); bgv.preload = 'auto';
+   bgv.addEventListener('loadedmetadata', () => { try { bgv.currentTime = BG_AT; } catch (e) {} }, { once: true });
+   bgv.addEventListener('playing', () => { if (done) return; done = true; clearTimeout(t); bgState = 'video'; setTimeout(() => bgv.classList.add('on'), 150); }, { once: true });
+   bgv.addEventListener('error', give, { once: true });
+   bgv.src = BG;
+   t = setTimeout(give, 6000);
+   const p = bgv.play(); if (p && p.catch) p.catch(give);
+  } catch (e) { give(); }
  };
  const bgPause = () => { if (bgState === 'video') bgv.pause(); };
  const bgResume = () => { if (bgState === 'video' && bgv.paused) bgv.play().catch(() => {}); };
