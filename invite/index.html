@@ -2,9 +2,9 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>초대 · 윤정호 개인전 《드러나는 순간》</title>
-<meta name="description" content="2026. 12. 14 – 2027. 1. 13 · 갤러리 리즈민(대구 수성구 세진로 45-2) · Opening Reception 12. 14 (월) 18:00">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>드러나는 순간 초대장</title>
+<meta name="description" content="윤정호 개인전 《드러나는 순간》 · 2026. 12. 14 – 2027. 1. 13 · 갤러리 리즈민(대구 수성구 세진로 45-2) · Opening Reception 12. 14 (월) 18:00">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://peteryoon84.github.io/invite/">
 <meta property="og:title" content="윤정호 개인전 《드러나는 순간》 초대">
@@ -14,204 +14,353 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.png">
+<link rel="preload" as="image" href="poster_art.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400&display=swap">
 <style>
-/* VOICE  정중하고 담백한 개인전 초대장 — 엽서 한 장을 손에 든 느낌
-   IDEA   인쇄된 엽서: 검은 띠 위 흰 글, 타일 줄눈 바탕
-   PICTURE 엽서 앞면 그림이 첫 화면의 주인공
-   COLOUR 줄눈 회녹(#dfe5e1) 바탕 · 먹색 띠(#111) · 산호 타일(#e0645a) 한 점 · 제목만 청록/자홍 어긋남
-   TYPE/LAYOUT Noto Sans KR 넷 크기 · 첫 화면 그림+정보 두 칸, 600px 아래 한 줄 */
-:root{color-scheme:light dark;--bg:light-dark(#dfe5e1,#141615);--ink:light-dark(#151515,#ecebe6);--sub:light-dark(#4b524e,#a9aeab);--band:#111;--on:#F4F1EA;--coral:#e0645a;--line:light-dark(#c4ccc7,#2b2f2d);--card:light-dark(#eef1ee,#1c1f1d)}
+/* v3 (12/07) — 12/03 초대장(현수막 한 장 판)을 그대로 잇고 오프닝 리셉션 · 작가 노트 · 참석 체크 · 방명록을 더함
+   IDEA: 갤러리 앞에 걸릴 현수막 그대로 — 〈흐름(Flow) #1〉 인셉션 장면 위 검은 글 상자
+   PICTURE: 현수막 그림이 화면을 꽉 채움, 서문 · 작가 노트 · 티저 · 약도 · 참석은 그 위에 겹쳐 열림
+   COLOUR and TYPE: 산호 · 줄눈 회백 · 먹색 상자 · 흰 글, Noto Sans KR · 서문과 작가 노트만 Noto Serif KR
+   LAYOUT: 한 화면 고정 — 글 상자 오른쪽 아래, 맨 아래 단추 여섯(3 × 2) */
+:root{color-scheme:light;--frame:#d5dcd7;--box:#111;--white:#fff;--sheet:rgba(14,14,14,.96);--soft:#b9bcb8;--coral:#df5a50;--metro:#2e9d3f}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;
- background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:160px 160px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,16px)}
-.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(28px,6vw,72px) 0}
-.card{width:100%;height:auto;display:block;box-shadow:0 18px 40px rgba(0,0,0,.28),0 2px 6px rgba(0,0,0,.2);transform:rotate(-1.2deg)}
-.tags{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
-.tag{background:var(--band);color:var(--on);padding:.18em .55em;line-height:1.35;display:inline-block}
-.t1{font-size:clamp(40px,7vw,64px);font-weight:800;letter-spacing:-.01em;text-shadow:-3px 0 #00C8DC,3px 0 #F028B4;padding:.1em .35em}
-.t2{font-size:clamp(17px,2.2vw,20px)}
-.t3{font-size:16px}
-.rec{margin-top:18px;border-left:6px solid var(--coral);padding:6px 0 6px 16px}
-.rec small{display:block;color:var(--coral);font-weight:700;font-size:15px;letter-spacing:.02em}
-.rec b{display:block;font-size:clamp(30px,4.6vw,44px);font-weight:800;line-height:1.15;white-space:nowrap}
-.rec span{color:var(--sub);font-size:15px}
-.lead{margin:22px 0 0;color:var(--sub);max-width:34em}
-.cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;margin-top:20px;padding:0 22px;background:var(--coral);color:#fff;font-weight:700;text-decoration:none;border-radius:2px}
-section{padding:clamp(28px,5vw,56px) 0;border-top:1px solid var(--line)}
-h2{font-size:clamp(24px,3.4vw,32px);line-height:1.15;margin:0 0 6px;font-weight:800}
-.hint{color:var(--sub);margin:0 0 22px}
-.panel{background:var(--card);padding:clamp(18px,3vw,32px);max-width:640px;box-shadow:0 1px 0 var(--line)}
+html,body{height:100%}
+body{margin:0;background:var(--frame);color:var(--white);font:16px/1.6 "Noto Sans KR",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow:hidden}
+[hidden]{display:none!important}
+.stage{height:100vh;height:100dvh;display:grid;place-items:center}
+.poster{position:relative;height:100%;width:min(100vw,calc(100vh*2/3));width:min(100vw,calc(100dvh*2/3));overflow:hidden;container-type:size;background:var(--coral)}
+@media (min-aspect-ratio:3/4){.stage{padding:20px}.poster{box-shadow:0 30px 60px -28px rgba(0,0,0,.55)}}
+.art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;display:block}
+.labels{position:absolute;right:max(14px,4cqw);left:max(14px,4cqw);bottom:calc(112px + env(safe-area-inset-bottom,0px) + 5cqh);display:flex;flex-direction:column;align-items:flex-end;gap:max(7px,1.2cqh);text-align:right}
+.lb{display:inline-block;background:var(--box);color:var(--white);padding:.18em .6em;line-height:1.4}
+.lb.t{font-weight:500;font-size:clamp(30px,11cqw,64px);line-height:1.2;padding:.16em .4em;margin:0 0 max(6px,1cqh);
+ text-shadow:-.055em .02em #19e1f0,.055em .02em #ff2fae;animation:settle 2.2s cubic-bezier(.2,.7,.2,1) 1}
+@keyframes settle{0%{text-shadow:-.22em .02em #19e1f0,.22em .02em #ff2fae}100%{text-shadow:-.055em .02em #19e1f0,.055em .02em #ff2fae}}
+.lb.en{font-size:clamp(15px,4.6cqw,27px)}
+.lb.s{font-size:clamp(13px,3.9cqw,22px)}
+.lb.d{font-size:clamp(12.5px,3.6cqw,23px);white-space:nowrap}
+.lb.r{font-size:clamp(14px,4.2cqw,25px);font-weight:700;white-space:nowrap;text-decoration:none;margin-top:max(4px,.8cqh);border-left:max(5px,1.2cqw) solid var(--coral)}
+.lb.r em{font-style:normal;color:#ffb2a9}
+a.lb.r:hover,a.lb.r:focus-visible{background:var(--white);color:var(--box);outline:none}
+a.lb.r:hover em,a.lb.r:focus-visible em{color:var(--coral)}
+@container (max-width:350px){.lb.d{white-space:normal}}
+.nw{white-space:nowrap}
+.bar{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:rgba(12,12,12,.92);padding-bottom:env(safe-area-inset-bottom,0px)}
+.bar a,.bar button{appearance:none;border:0;background:none;color:var(--white);font:inherit;font-size:clamp(13.5px,3.6cqw,16px);min-height:56px;display:flex;align-items:center;justify-content:center;gap:4px;text-decoration:none;cursor:pointer;padding:0 4px;text-align:center;line-height:1.25;border-left:1px solid rgba(255,255,255,.14);border-top:1px solid rgba(255,255,255,.14)}
+.bar > :nth-child(3n+1){border-left:0}
+.bar > :nth-child(-n+3){border-top:0}
+.bar .hot{background:var(--coral);font-weight:700}
+.bar a:hover,.bar button:hover,.bar a:focus-visible,.bar button:focus-visible{background:var(--white);color:var(--box);outline:none}
+.sheet{position:absolute;inset:0;background:var(--sheet);color:#f2f2ef;overflow-y:auto;overscroll-behavior:contain;padding:64px max(18px,6cqw) 40px;animation:rise .35s ease-out}
+@keyframes rise{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+.close{position:absolute;top:10px;right:10px;min-height:44px;min-width:44px;padding:0 14px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;font:inherit;font-size:15px;cursor:pointer}
+.close:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,.seg button:focus-visible,.go:focus-visible{outline:3px solid #19e1f0;outline-offset:2px}
+.in{max-width:34em;margin:0 auto}
+h2{font-size:clamp(22px,6cqw,30px);line-height:1.25;margin:0 0 4px;font-weight:700}
+h3{font-size:20px;margin:36px 0 4px;font-weight:700}
+.sub{color:var(--soft);font-size:14px;margin:0 0 18px}
+.note{background:#fff;color:#111;padding:16px 18px;margin:0 0 30px;font-size:15.5px;line-height:1.8}
+.note b{display:block;text-align:right;font-weight:500;margin-top:6px}
+.note .rcp{display:block;margin-top:10px;padding-top:10px;border-top:1px solid #ddd;font-weight:700}
+.note .rcp i{font-style:normal;color:var(--coral)}
+.pref{font-family:"Noto Serif KR",Georgia,serif;font-size:16.5px;line-height:1.95}
+.pref p{margin:0 0 1.05em}
+.works{margin-top:26px;padding-top:16px;border-top:1px solid rgba(255,255,255,.18);color:var(--soft);font-size:14px}
+.works a{color:#fff}
+.video{position:relative;aspect-ratio:16/9;width:100%;background:#000;margin-top:6px}
+.video video{position:absolute;inset:0;width:100%;height:100%}
+.mapcard{background:#fff;margin:4px 0 18px}
+.mapcard svg{display:block;width:100%;height:auto}
+.m-st{stroke:#cfd4d0;stroke-width:3;fill:none}.m-sj{stroke:#2a2a2a;stroke-width:7;stroke-linecap:round}
+.m-dg{stroke:var(--metro);stroke-width:9;stroke-linecap:round}.m-box{fill:#111}
+.m-t{font-family:"Noto Sans KR",sans-serif;font-size:19px;fill:#151515;paint-order:stroke;stroke:#fff;stroke-width:7px;stroke-linejoin:round}
+.m-w{fill:#fff;stroke:none}.m-s{fill:#5a5e5b}.m-g{fill:var(--metro)}
+.m-gal{fill:var(--coral);stroke:#111;stroke-width:4}.m-stn{fill:#fff;stroke:#151515;stroke-width:5}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 16px;font-size:15.5px}
+dt{color:var(--soft);font-size:14px;white-space:nowrap;padding-top:2px}dd{margin:0}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;background:#fff;color:#111;text-decoration:none;font:inherit;font-size:15px;border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+#copied{color:var(--soft);font-size:14px}
+/* 참석 · 방명록 */
+.big{font-size:clamp(26px,7cqw,36px);font-weight:700;line-height:1.2;margin:2px 0 6px}
+.big i{font-style:normal;color:#ffb2a9;font-size:.5em;display:block;letter-spacing:.02em}
+form{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);padding:18px}
 label{display:block;font-weight:700;font-size:15px;margin:0 0 6px}
-.field{margin-bottom:18px}
-input,textarea,select{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);background:light-dark(#fff,#111312);color:var(--ink);border-radius:2px}
-textarea{min-height:96px;resize:vertical}
-input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #00C8DC;outline-offset:2px}
+.f{margin-bottom:16px}
+input,textarea,select{width:100%;font:inherit;font-size:16px;padding:11px 13px;border:1px solid rgba(255,255,255,.35);background:#1b1b1b;color:#fff;border-radius:0}
+textarea{min-height:88px;resize:vertical}
 .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.seg button{min-height:48px;font:inherit;font-weight:700;border:1.5px solid var(--line);background:light-dark(#fff,#111312);color:var(--ink);cursor:pointer;border-radius:2px}
-.seg button[aria-pressed=true]{background:var(--band);color:var(--on);border-color:var(--band)}
-.submit{min-height:50px;width:100%;font:inherit;font-weight:800;font-size:17px;background:var(--band);color:var(--on);border:0;cursor:pointer;border-radius:2px}
-.submit:disabled{opacity:.55;cursor:wait}
-.msg{margin:14px 0 0;font-weight:700;min-height:1.6em}
-.msg.ok{color:light-dark(#1f7a4d,#6fd3a0)}.msg.err{color:var(--coral)}
-.map{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(18px,4vw,40px);align-items:start}
-.map img{width:100%;height:auto;display:block;background:#fff}
-.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
-dl{margin:0}dt{font-weight:700;margin-top:12px}dd{margin:2px 0 0;color:var(--sub)}
-.book{display:grid;gap:12px;margin-top:22px;max-width:640px}
-.note{background:var(--card);padding:14px 16px;border-left:4px solid var(--band)}
-.note b{font-weight:800}.note time{color:var(--sub);font-size:13px;margin-left:8px;white-space:nowrap}
-.note p{margin:4px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
-.empty{color:var(--sub)}
-footer{padding:36px 0 56px;color:var(--sub);font-size:14px;border-top:1px solid var(--line)}
-footer a{color:var(--ink)}
-@media(max-width:700px){.hero,.map{grid-template-columns:minmax(0,1fr)}.card{max-width:420px;margin:0 auto;transform:none}}
-@media(prefers-reduced-motion:no-preference){.card{transition:transform .6s ease}.card:hover{transform:rotate(0)}}
+.seg button{min-height:48px;font:inherit;font-weight:700;border:1px solid rgba(255,255,255,.35);background:#1b1b1b;color:#fff;cursor:pointer}
+.seg button[aria-pressed=true]{background:#fff;color:#111;border-color:#fff}
+.go{min-height:50px;width:100%;font:inherit;font-weight:700;font-size:17px;background:var(--coral);color:#fff;border:0;cursor:pointer}
+.go:disabled{opacity:.55;cursor:wait}
+.msg{margin:12px 0 0;font-weight:700;min-height:1.6em}
+.msg.ok{color:#8fe0b4}.msg.err{color:#ffb2a9}
+.book{display:grid;gap:10px;margin-top:16px}
+.entry{background:#fff;color:#111;padding:12px 14px}
+.entry b{font-weight:700}.entry time{color:#777;font-size:13px;margin-left:8px;white-space:nowrap}
+.entry p{margin:4px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.empty{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){.lb.t,.sheet{animation:none}}
+/* 가상 전시관을 초대장 안에서 엶(gallery/ 폴더 · 화면 가득) */
+.gal{position:fixed;inset:0;z-index:50;background:#121214}
+.gal iframe{display:block;width:100%;height:100%;border:0}
 </style>
 </head>
 <body>
-<main class="wrap">
-  <header class="hero">
-    <img class="card" src="card.jpg" width="900" height="1320" alt="《드러나는 순간》 엽서 앞면 — 붉은 타일 바닥 위로 물이 흘러 줄눈이 휘어 보이는 그림">
-    <div>
-      <div class="tags">
-        <span class="tag t3">윤정호 개인전 · YOON Jungho</span>
-        <h1 class="tag t1" style="margin:0">드러나는 순간</h1>
-        <span class="tag t2">The Moment of Revealing</span>
-        <span class="tag t2">2026. 12. 14 (월) – 2027. 1. 13 (수) · 11:00 – 18:00</span>
-        <span class="tag t3">갤러리 리즈민 · 대구 수성구 세진로 45-2 1층</span>
-      </div>
-      <div class="rec">
-        <small>Opening Reception</small>
-        <b>12. 14 (월) 오후 6시</b>
-        <span>전시 첫날 저녁, 갤러리 리즈민</span>
-      </div>
-      <p class="lead">물과 빛, 막 사이에서 무언가가 드러나는 순간들을 모았습니다. 첫날 저녁 오프닝에 오셔서 함께 봐 주시면 큰 힘이 되겠습니다.</p>
-      <a class="cta" href="#rsvp">참석 여부 알려 주기</a>
-    </div>
-  </header>
+<main class="stage">
+ <div class="poster" id="poster">
+  <img class="art" src="poster_art.jpg" alt="현수막 그림 — 산호색 타일 구덩이에 물이 차오르며 격자가 휘는 〈흐름(Flow) #1〉 장면" width="1200" height="1788" fetchpriority="high" decoding="async">
 
-  <section id="rsvp">
-    <h2>오프닝 참석 여부</h2>
-    <p class="hint">12월 14일(월) 오후 6시 리셉션 준비를 위해 알려 주세요. 남기신 내용은 작가만 봅니다.</p>
-    <form class="panel" id="rf" novalidate>
-      <div class="field"><label for="rn">이름</label><input id="rn" maxlength="40" autocomplete="name" required placeholder="예: 홍길동"></div>
-      <div class="field"><label id="rsl">참석하시나요?</label>
-        <div class="seg" role="group" aria-labelledby="rsl">
-          <button type="button" data-v="참석" aria-pressed="false">참석</button>
-          <button type="button" data-v="미정" aria-pressed="false">미정</button>
-          <button type="button" data-v="불참" aria-pressed="false">불참</button>
-        </div></div>
-      <div class="field" id="cf"><label for="rc">오시는 인원 (본인 포함)</label>
-        <select id="rc"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></div>
-      <div class="field"><label for="rt">작가에게 한마디 (선택)</label><textarea id="rt" maxlength="300" placeholder="예: 조금 늦게 도착해요"></textarea></div>
-      <button class="submit" id="rb">보내기</button>
-      <p class="msg" id="rm" role="status" aria-live="polite"></p>
-    </form>
+  <div class="labels">
+   <h1 class="lb t">드러나는 순간</h1>
+   <span class="lb en">The Moment of Revealing</span>
+   <span class="lb s">윤정호 개인전 · YOON Jungho</span>
+   <span class="lb d"><span class="nw">2026. 12. 14 (월) – 2027. 1. 13 (수)</span> · <span class="nw">11:00 – 18:00</span></span>
+   <span class="lb s">갤러리 리즈민 · 대구 수성구 세진로 45-2 1층</span>
+   <a class="lb r" href="#rsvp" data-open="rsvp"><em>Opening Reception</em> · 12. 14 (월) 18:00</a>
+  </div>
+
+  <nav class="bar" aria-label="초대장">
+   <button type="button" data-open="preface">초대 · 서문</button>
+   <button type="button" data-open="statement">작가 노트</button>
+   <button type="button" data-open="teaser">티저 영상</button>
+   <button type="button" data-gallery>가상 전시관</button>
+   <button type="button" data-open="map">오시는 길</button>
+   <button type="button" class="hot" data-open="rsvp">참석 · 방명록</button>
+  </nav>
+
+  <section class="sheet" id="preface" hidden aria-label="초대의 말과 전시 서문">
+   <button class="close" type="button" data-close>닫기 ✕</button>
+   <div class="in">
+    <p class="note">물과 유리, 화면처럼 빛이 지나가는 얇은 막은 맑을수록 보이지 않습니다. 그 막이 흔들리며 잠깐 모습을 드러내는 순간을 영상과 실시간 인터랙션, 회화로 펼쳤습니다. 귀한 걸음으로 함께해 주시면 감사하겠습니다.<span class="rcp"><i>Opening Reception</i> · 2026. 12. 14 (월) 오후 6시 · 갤러리 리즈민</span><b>윤정호 드림</b></p>
+    <h2>전시 서문</h2>
+    <p class="sub">윤정호 개인전 《드러나는 순간》 · 갤러리 리즈민 · 2026. 12. 14. – 2027. 1. 13.</p>
+    <div class="pref">
+     <p>고대 그리스의 화가 제욱시스는 새가 쪼러 올 만큼 생생한 포도를 그렸지만, 파라시오스의 그림을 가린 천을 걷으려다 그 천이 그림이라는 것을 알았다. 그림을 가린 장막이 곧 그림이었다.</p>
+     <p>유리나 물, 화면처럼 빛이 지나가는 얇은 막(membrane)도 맑을수록 보이지 않는다. 우리는 그것을 거쳐 보면서도 대상을 곧바로 본다고 여긴다. 막이 제 모습을 드러내는 것은 흔들리거나 기울거나 얇아지는 짧은 동안뿐이다.</p>
+     <p>윤정호는 그동안 한 사람을 하나의 틀로 정리하는 시선을 빛으로 보여 주었다. 플래시와 스포트라이트 앞에서 얼굴은 하얗게 지워졌다. 개인전과 단체전으로 꾸준히 작업을 이어 온 작가는 이번 개인전에서 사람에게서 눈을 돌려, 그 사람을 보이게 하던 막을 본다.</p>
+     <p>〈흐름(Flow)〉 네 편에서는 타일 구덩이에 물이 차오른다. 물결이 지나가면 격자가 휘고, 흰 줄눈의 가장자리에서 빛이 붉고 푸른 띠로 갈라진다. 물이 파장마다 빛을 다르게 꺾기 때문이다. 수면이 고요해지면 색도 사라진다. 긴 벽의 〈자유로운 흐름과 자유롭지 않은 벽〉에서는 빛 구슬이 관객이 선 자리를 따라가고, 석유 · 타르 같은 물질과 기름막에서 비눗방울과 흰 낱알까지 일곱 가지 막이 차례로 벽을 채우며 그 빛을 피해 흐른다. 막이 얇아진 자리마다 빛이 갈라져 색이 생긴다. 회화 연작은 그 순간을 캔버스 위에 멈춘다. 두 편의 영상 〈틈〉과 〈가까워질수록 멀어지는 #2〉는 같은 물음을 이야기로 옮긴다.</p>
+    </div>
+    <p class="works">출품 · 〈흐름(Flow)〉 #1–#4 · 〈자유로운 흐름과 자유롭지 않은 벽〉 · 〈틈〉 · 〈가까워질수록 멀어지는 #2〉 · 회화 연작 9점<br>작가 사이트 <a href="https://peteryoon84.github.io/#w/revealing2026" target="_blank" rel="noopener">peteryoon84.github.io</a></p>
+   </div>
   </section>
 
-  <section id="map">
+  <section class="sheet" id="statement" hidden aria-label="작가 노트">
+   <button class="close" type="button" data-close>닫기 ✕</button>
+   <div class="in">
+    <h2>작가 노트</h2>
+    <p class="sub">Artist Statement · 윤정호</p>
+    <div class="pref">
+     <p>오늘날 한 사람을 먼저 설명하는 것은 말보다 화면 너머에 쌓인 기록이다. 무엇을 오래 보았고 어디서 멈추어 저장했는지가 곧 취향과 등급이 되고, 알고리즘은 그 값에 맞추어 다음 장면을 내민다. 지금의 피드는 순식간에 바이럴되어 복제되는 똑같은 영상들로 채워진다. 비슷한 구도와 편집 속도, 검증된 리듬과 색감으로 다듬어진 화면들은 하나의 조용한 메시지를 반복해 건넨다. 계산된 평균과 익숙한 문법에 맞추면 더 쉽게 읽히고 더 빠르게 선택받을 수 있다는 권유다. 얼굴 없는 이 분류 앞에서 우리는 추천 목록이 비추어 키운 취향을 본래 자신의 것이라 여기며 고른다. 본인의 작업은 오래전 「평균적으로」라는 말에서 시작했다. 끝없이 달라지는 한 사람을 하나의 기표로 줄여 부르던 습관이, 이제는 보이지 않는 알고리즘의 언어로 일상의 감각까지 매끄럽게 정렬하고 있다.</p>
+     <p>인공지능이 이미지와 영상을 순식간에 생성하는 시대에 들어, 이 고민은 사유를 넘어 작업자 개인의 절실한 감정으로 다가온다. 기술의 발전은 분명 눈부시고 아름답다. 몇 줄의 명령만으로 정교한 빛과 질감, 살아 움직이는 듯한 장면이 구현되는 풍경 앞에서는 새로운 가능성에 대한 희망도 품게 된다. 그러나 바로 그 감탄의 이면에서 본인은 깊은 좌절감과 허망함을 함께 겪는다. 오랜 시간 눈과 손으로 더듬으며 쌓아 올린 판단과 노동의 무게가 기술의 속도 앞에서 단번에 가치 없는 일처럼 밀려나는 감각 때문이다. 기계가 평균적인 아름다움을 무한히 찍어 내는 흐름 속에서 개인의 느린 시선과 작업은 어떤 자리를 지킬 수 있는지 본인은 자주 멈추어 되묻는다. 그럼에도 본인은 이 기술을 그저 밀어낼 수 없다. 본인을 허망하게 만드는 힘과 본인을 매혹하는 눈부신 아름다움이 같은 매체의 작동 안에서 동시에 벌어지고 있기 때문이다.</p>
+     <p>돌이켜 보면 본인의 작업에서 가장 중요했던 것은 대상을 하나의 틀로 규정하고 분류해 온 매체였다. 화면 속 얼굴들은 그 매체가 일하는 모습을 보여 주는 자리였다. 본인은 그동안 한 사람을 고정된 기준으로 재단하는 시선, 곧 억압의 메커니즘을 빛과 카메라의 조건으로 다루어 왔다. 〈Human plurality〉(2018)에서는 강한 플래시가 얼굴을 하얗게 지웠고, 철제 좌대 위에 누운 사진을 루페로 가까이 들여다볼수록 얼굴은 오히려 더 지워졌다. 〈시선이 머문 자리엔 아무도 없다〉에서는 스포트라이트가 가장 세게 닿는 자리에 아무도 남지 않았다. 〈세움몰이(Ge-Stell)〉(2019)에서는 노출을 고정한 카메라가 여섯 시간의 빛을 하나의 설정값으로 받아들이고, 그 곁으로 뉴스 화면과 기계가 만든 십만 개의 얼굴이 흘렀다. 하이데거가 짚었듯 현대 기술은 세계를 한 가지 방식으로만 탈은폐하면서 나머지 드러남의 가능성을 가린다. 지나치게 강한 빛이 대상을 백색으로 지워 버리듯 극단적인 드러냄은 곧 소거가 된다. 그때 본인의 화면에서 매체는 사람을 몰아세우고 드러내면서 동시에 지우는 장치로 서 있었고, 그 장면들은 대체로 차갑고 어두웠다.</p>
+     <p>개인전과 단체전으로 꾸준히 작업을 이어 오며 여는 이번 개인전 《드러나는 순간》에서 본인은 시선이 향하던 대상에서 눈을 돌려, 그 시선을 만들어 온 매체 자체를 정면으로 마주한다. 오늘날 알고리즘과 바이럴 영상이 우리에게 닿는 접면 역시 유리와 화면 같은 얇고 투명한 경계다. 고대 그리스의 화가 제욱시스는 맞수 파라시오스의 그림을 가린 천을 걷으려다, 그 천이 바로 그림이었음을 알았다. 본인이 말하는 「막(membrane)」도 그 천처럼, 빛이 지나가며 세계를 건네는 매개이자, 인식과 대상 사이에 놓인 투명한 층이다. 유리, 물, 렌즈, 화면 같은 막은 손에 익은 도구와 닮아 있다. 고요하고 매끄럽게 제 일을 다할수록 자신의 존재를 지우며, 우리가 아무런 매개 없이 대상을 곧바로 본다고 믿게 만든다. 그러나 막이 흔들리고 기울며 얇아지는 짧은 틈에는 두 가지가 함께 드러난다. 늘 뒤편에 숨어 있던 매개의 존재와 그 아래 깔려 있던 규격화된 기준 자체가 모습을 드러내고, 단일한 흰빛으로만 보이던 빛 속에 겹쳐 있던 여러 파장이 비로소 색으로 갈라져 나온다. 이전 작업이 매체에 의해 몰아세워지며 탈은폐되는 구조를 어둡게 비추었다면, 이번 전시에서 본인은 그 막이 어긋나고 흔들리는 과정 자체가 하나의 눈부신 아름다움으로 바뀌는 순간을 오래 들여다본다.</p>
+     <p>세로로 선 네 화면에서 나란히 펼쳐지는 〈흐름(Flow)〉에는 사람이 나오지 않는다. 타일로 덮인 깊은 구덩이가 있고, 그 윗면을 유리판이 덮는다. 이전 작업에서 사람의 얼굴이 있던 자리에는 시대마다 우리가 쌓아 온 욕망의 모양들이 들어선다. 〈소유의 문법〉의 크림슨 타일 위로는 주두와 몰딩과 흉상처럼 부를 드러내던 장식들이 솟아오르고, 〈오래된 미래〉의 흰 타일 위로는 한때 새로웠던 기기들이 비처럼 떨어져 쌓인다. 〈분할된 풍경, 대구〉에서는 위에서 내려다본 도시의 구획이 바닥이 되고, 〈학습된 자연〉의 검은 타일은 구슬과 이끼와 풀 같은, 학습된 자연의 재질로 덮인다. 이 욕망의 형상들은 대개 우리가 처음부터 스스로 고른 것이 아니다. 화면이 먼저 보여 주고, 우리는 그것을 원하게 되며, 원하는 만큼 그 모양과 규격에 맞추어 자신을 줄 세운다. 예전 작업에서 플래시와 스포트라이트가 바깥에서 하던 일을 이제는 욕망이 대신한다. 억압의 메커니즘은 외부의 빛에서 안쪽의 바람으로 자리를 옮겼다.</p>
+     <p>〈흐름〉의 화면은 깊은 어둠에서 시작한다. 작은 빛 하나가 타일의 줄눈을 따라 나아가고, 유리판 아래 구덩이에 물이 차오른다. 수면이 고요할 때 아래의 격자는 빈틈없이 곧다. 그러나 물결이 지나가며 막이 기울어지는 자리마다 반듯하던 격자가 휘고, 흰 줄눈과 어두운 타일이 맞닿은 경계에서 빛이 붉고 푸른 띠로 갈라진다. 물이 파장마다 빛을 조금씩 다르게 꺾어 일으키는 분산이다. 경계가 없는 넓은 면에서는 같은 어긋남이 일어나도 눈에 띄지 않는다. 이 작업에서 격자는 빛의 갈라짐을 드러내는 장치이자, 막이 흔들렸다는 사실을 새기는 눈금이다.</p>
+     <p>구덩이 안에서 물이 깊어지고 쌓인 것들이 솟아오르며 떨어지기를 거듭하다가, 어느 순간 바닥이 벽처럼 일어서고 물이 한쪽으로 쏟아진다. 부의 장식과 한때의 기기, 분할된 도시의 구획처럼 서로 다른 시대에 걸쳐 쌓아 올린 것들이 어두운 구덩이 안에서 한꺼번에 부서져 물결에 실려 흩어진다. 담고 있는 내용은 어둡고 무거울 수 있다. 그러나 바로 그 가장 깊은 어둠의 자리에서, 여러 시간의 겹이 한데 쌓이고 부딪히며 수면의 기울기가 극에 달할 때, 막은 가장 크게 흔들리고 가장 화려하고 동적인 빛의 움직임을 우리 앞에 펼쳐 보인다. 〈학습된 자연〉의 검은 타일 역시 같은 물 안에서 다른 시간의 층위를 통과한다. 구슬과 이끼, 풀로 덮였던 바닥은 물 아래에서 거울이 되고, 거울 바닥의 상자 안에서 큰 파도가 친다. 파도의 마루가 지나간 자리의 타일은 글자로 바뀌며, 물이 사라진 뒤에는 흰 점의 흐름이 바닥을 쓸고 지나가 처음의 검은 타일로 돌아간다. 이윽고 물이 빠지면 구덩이에는 처음의 빈 격자만 남고, 그토록 찬란하게 번지던 색도 아무 일 없었다는 듯 함께 닫힌다.</p>
+     <p>〈자유로운 흐름과 자유롭지 않은 벽〉은 같은 막을 더 먼 거리에서 물질 그 자체로 마주한다. 긴 벽에 실시간으로 계산되는 투명한 막이 처음 놓이고 가장 오래 머문다. 아무도 없을 때 막은 음악에 맞추어 흔들리고, 관객이 다가가면 그 자리에 빛이 생겨 막은 그 빛을 피해 비켜 흐른다. 이어 막은 타르와 기름막, 금속 풍선, 파도, 비눗방울, 오래된 기기, 흰 낱알로 재질을 바꾸며 한 바퀴를 돈 뒤 다시 투명한 막으로 돌아온다. 얇아진 막의 앞면과 뒷면에서 되돌아온 빛이 서로 겹치며 두께에 따라 달라지는 얇은 막의 간섭색이 번진다. 〈흐름〉에서 화면 바깥에 서 있던 보는 이는 이 벽 앞에서 비로소 막을 흔드는 빛의 자리가 되며, 투명한 경계를 움직이는 것이 자기 자신임을 마주한다. 회화 연작은 영상 속에서 몇 초 만에 스치고 닫히는 이 어긋남을 캔버스 위에 멈춘다. 투명한 막 아래 격자가 휘고 몇몇 가장자리에서만 빛이 갈라지는 찰나가, 붓의 느린 시간 안에서 오래 머문다.</p>
+     <p>이 전시의 색은 물체가 지닌 색이 아니라 빛이 갈라지며 생긴 색이다. 막이 흔들리고 기울며 얇아지는 만큼만 분산과 간섭으로 생겨났다가, 표면이 다시 고요해지면 자취 없이 닫힌다. 회화는 그렇게 곧 사라질 빛의 색을 물감으로 붙들어 둔다. 예전 작업에서 매체는 사람을 몰아세우며 탈은폐하는 어두운 장치였다. 이번에 본인은 그 어둠을 지우지 않은 채, 바로 그 가장 어두운 자리에서 매체가 흔들리며 피워 올리는 빛을 오래 응시한다. 여러 시대의 욕망과 기준이 겹겹이 쌓여 무너지는 틈에서 가장 화려하고 동적인 움직임이 드러나듯, 본인을 허망하게 하는 기술과 본인이 감탄하는 기술은 둘이 아니며, 우리를 규격 속에 줄 세우던 막과 스스로 빛나는 막도 같은 막이다. 모든 것을 닮은 모양과 매끄러운 평균으로 정리해 건네는 이 투명한 막이 아무런 떨림 없이 고요히 작동하는 동안, 우리는 그 빛 속에 겹쳐 있던 얼마나 많은 색과 어긋남을 보지 못한 채 지나쳐 왔을까?</p>
+    </div>
+   </div>
+  </section>
+
+  <section class="sheet" id="teaser" hidden aria-label="티저 영상">
+   <button class="close" type="button" data-close>닫기 ✕</button>
+   <div class="in">
+    <h2>티저 영상</h2>
+    <p class="sub">1분 · 소리가 있습니다</p>
+    <div class="video"><video id="vid" playsinline controls preload="none" poster="teaser_poster.jpg" src="teaser_1min_v6_720p_v1.mp4"></video></div>
+   </div>
+  </section>
+
+  <section class="sheet" id="map" hidden aria-label="오시는 길">
+   <button class="close" type="button" data-close>닫기 ✕</button>
+   <div class="in">
     <h2>오시는 길</h2>
-    <p class="hint">대구 수성구 세진로 45-2 1층 · 갤러리 리즈민</p>
-    <div class="map">
-      <img src="map.jpg" width="1000" height="625" alt="약도 — 지하철 2호선 수성구청역 4번 출구와 만촌역 1번 출구 사이, 세진로 위 갤러리 리즈민">
-      <div>
-        <dl>
-          <dt>지하철</dt><dd>2호선 수성구청역 4번 출구 또는 만촌역 1번 출구에서 걸어서</dd>
-          <dt>관람</dt><dd>2026. 12. 14 (월) – 2027. 1. 13 (수) · 11:00 – 18:00</dd>
-          <dt>오프닝</dt><dd>12. 14 (월) 18:00</dd>
-        </dl>
-        <div class="links">
-          <a href="https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%20%EC%88%98%EC%84%B1%EA%B5%AC%20%EC%84%B8%EC%A7%84%EB%A1%9C%2045-2">네이버 지도</a>
-          <a href="https://map.kakao.com/link/search/%EB%8C%80%EA%B5%AC%20%EC%88%98%EC%84%B1%EA%B5%AC%20%EC%84%B8%EC%A7%84%EB%A1%9C%2045-2">카카오맵</a>
-        </div>
-      </div>
+    <p class="sub">엽서 뒷면 약도와 같습니다 · 거리와 방향은 대략</p>
+    <div class="mapcard">
+     <svg viewBox="0 0 760 470" role="img" aria-label="약도: 달구벌대로의 지하철 2호선 수성구청역 4번 출구와 만촌역 1번 출구 사이, 세진로 변에 갤러리 리즈민. 위쪽에 대구동원초.">
+      <line class="m-st" x1="24" y1="20" x2="24" y2="450"/><line class="m-st" x1="250" y1="20" x2="250" y2="450"/><line class="m-st" x1="505" y1="20" x2="505" y2="450"/><line class="m-st" x1="736" y1="20" x2="736" y2="450"/>
+      <line class="m-st" x1="24" y1="104" x2="760" y2="88"/>
+      <line class="m-sj" x1="10" y1="372" x2="760" y2="150"/>
+      <line class="m-dg" x1="10" y1="404" x2="750" y2="404"/>
+      <rect class="m-box" x="162" y="34" width="132" height="40"/><text class="m-t m-w" x="228" y="61" text-anchor="middle">대구동원초</text>
+      <text class="m-t m-s" x="602" y="196" transform="rotate(-16 602 196)" font-size="18">세진로</text>
+      <text class="m-t" x="368" y="180" text-anchor="middle" font-size="21" font-weight="700">갤러리 리즈민</text>
+      <text class="m-t m-s" x="368" y="206" text-anchor="middle" font-size="16">세진로 45-2 1층</text>
+      <text class="m-t m-s" x="380" y="446" text-anchor="middle" font-size="17">달구벌대로</text>
+      <text class="m-t m-g" x="150" y="350" text-anchor="middle" font-size="16" font-weight="700">지하철 2호선</text>
+      <text class="m-t" x="150" y="374" text-anchor="middle" font-size="17">수성구청역 4번 출구</text>
+      <text class="m-t" x="620" y="374" text-anchor="middle" font-size="17">만촌역 1번 출구</text>
+      <circle class="m-gal" cx="368" cy="232" r="13"/><circle class="m-stn" cx="150" cy="404" r="12"/><circle class="m-stn" cx="620" cy="404" r="12"/>
+     </svg>
     </div>
+    <dl>
+     <dt>장소</dt><dd>갤러리 리즈민<br><span id="addr">대구 수성구 세진로 45-2 1층</span></dd>
+     <dt>기간</dt><dd><span class="nw">2026. 12. 14 (월)</span> – <span class="nw">2027. 1. 13 (수)</span></dd>
+     <dt>시간</dt><dd>11:00 – 18:00</dd>
+     <dt>오프닝</dt><dd>2026. 12. 14 (월) 18:00</dd>
+     <dt>지하철</dt><dd>2호선 <span class="nw">수성구청역 4번 출구</span> · <span class="nw">만촌역 1번 출구</span></dd>
+    </dl>
+    <div class="row">
+     <a class="btn" href="https://map.kakao.com/link/search/%EB%8C%80%EA%B5%AC%20%EC%88%98%EC%84%B1%EA%B5%AC%20%EC%84%B8%EC%A7%84%EB%A1%9C%2045-2" target="_blank" rel="noopener">카카오맵</a>
+     <a class="btn" href="https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%20%EC%88%98%EC%84%B1%EA%B5%AC%20%EC%84%B8%EC%A7%84%EB%A1%9C%2045-2" target="_blank" rel="noopener">네이버 지도</a>
+     <button class="btn ghost" id="copy" type="button">주소 복사</button>
+     <span id="copied" aria-live="polite"></span>
+    </div>
+   </div>
   </section>
 
-  <section id="book">
-    <h2>방명록</h2>
-    <p class="hint">축하의 말이나 전시를 보신 느낌을 남겨 주세요. 누구나 볼 수 있습니다.</p>
-    <form class="panel" id="bf" novalidate>
-      <div class="field"><label for="bn">이름</label><input id="bn" maxlength="30" autocomplete="name" required></div>
-      <div class="field"><label for="bt">남길 말</label><textarea id="bt" maxlength="500" required></textarea></div>
-      <button class="submit" id="bb">남기기</button>
-      <p class="msg" id="bm" role="status" aria-live="polite"></p>
+  <section class="sheet" id="rsvp" hidden aria-label="오프닝 참석 여부와 방명록">
+   <button class="close" type="button" data-close>닫기 ✕</button>
+   <div class="in">
+    <h2>오프닝 리셉션</h2>
+    <p class="big"><i>Opening Reception</i>2026. 12. 14 (월) 오후 6시</p>
+    <p class="sub">갤러리 리즈민 · 대구 수성구 세진로 45-2 1층 · 준비를 위해 참석 여부를 알려 주세요. 남기신 내용은 작가만 봅니다.</p>
+    <form id="rf" novalidate>
+     <div class="f"><label for="rn">이름</label><input id="rn" maxlength="40" autocomplete="name" placeholder="예: 홍길동"></div>
+     <div class="f"><label id="rsl">참석하시나요?</label>
+      <div class="seg" role="group" aria-labelledby="rsl">
+       <button type="button" data-v="참석" aria-pressed="false">참석</button>
+       <button type="button" data-v="미정" aria-pressed="false">미정</button>
+       <button type="button" data-v="불참" aria-pressed="false">불참</button>
+      </div></div>
+     <div class="f" id="cf"><label for="rc">오시는 인원 (본인 포함)</label>
+      <select id="rc"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></div>
+     <div class="f"><label for="rt">작가에게 한마디 (선택)</label><textarea id="rt" maxlength="300" placeholder="예: 조금 늦게 도착해요"></textarea></div>
+     <button class="go" id="rb">보내기</button>
+     <p class="msg" id="rm" role="status" aria-live="polite"></p>
+    </form>
+
+    <h3 id="book">방명록</h3>
+    <p class="sub">축하의 말이나 전시를 보신 느낌을 남겨 주세요. 누구나 볼 수 있습니다.</p>
+    <form id="bf" novalidate>
+     <div class="f"><label for="bn">이름</label><input id="bn" maxlength="30" autocomplete="name"></div>
+     <div class="f"><label for="bt">남길 말</label><textarea id="bt" maxlength="500"></textarea></div>
+     <button class="go" id="bb">남기기</button>
+     <p class="msg" id="bm" role="status" aria-live="polite"></p>
     </form>
     <div class="book" id="list"><p class="empty">방명록을 불러오는 중…</p></div>
+   </div>
   </section>
+ </div>
 </main>
-<footer class="wrap">
-  <a href="https://peteryoon84.github.io/#w/revealing2026">하이라이트 영상 보기</a> · 윤정호 YOON Jungho · Gallery 리즈민
-</footer>
+<div class="gal" id="gal" hidden></div>
+
 <script>
 {
-const P='projects/revealing2026/databases/(default)/documents';
-const API='https://firestore.googleapis.com/v1/'+P;
-const $=id=>document.getElementById(id);
-const rid=()=>{const a=new Uint8Array(12);crypto.getRandomValues(a);return Array.from(a,b=>b.toString(36).padStart(2,'0')).join('').slice(0,20)};
-const str=s=>({stringValue:s});
-async function add(col,fields){
-  const body={writes:[{update:{name:P+'/'+col+'/'+rid(),fields},currentDocument:{exists:false},
-    updateTransforms:[{fieldPath:'at',setToServerValue:'REQUEST_TIME'}]}]};
-  const r=await fetch(API+':commit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
-  if(!r.ok) throw new Error(r.status);
-}
-const say=(el,t,ok)=>{el.textContent=t;el.className='msg '+(ok?'ok':'err')};
+ const sheets = ['preface', 'statement', 'teaser', 'map', 'rsvp'];
+ const vid = document.getElementById('vid');
+ let last = null;
+ const closeAll = () => {
+  for (const id of sheets) document.getElementById(id).hidden = true;
+  if (vid && !vid.paused) vid.pause();
+  if (location.hash) history.replaceState(null, '', location.pathname);
+  if (last) { last.focus(); last = null; }
+ };
+ const open = (id, from) => {
+  if (!sheets.includes(id)) return;
+  for (const s of sheets) document.getElementById(s).hidden = s !== id;
+  const el = document.getElementById(id);
+  el.scrollTop = 0;
+  last = from || null;
+  el.querySelector('.close').focus({ preventScroll: true });
+  if (id === 'rsvp') loadBook();
+ };
+ document.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', e => { e.preventDefault(); open(b.dataset.open, b); }));
+ document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', closeAll));
+ document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeAll(); closeGallery(); } });
 
-/* 참석 체크 */
-let st='';
-const segs=[...document.querySelectorAll('.seg button')];
-segs.forEach(b=>b.addEventListener('click',()=>{st=b.dataset.v;segs.forEach(x=>x.setAttribute('aria-pressed',x===b));$('cf').style.display=st==='불참'?'none':''}));
-$('rf').addEventListener('submit',async e=>{
-  e.preventDefault();
-  const name=$('rn').value.trim(), note=$('rt').value.trim();
-  if(!name){say($('rm'),'이름을 적어 주세요.');$('rn').focus();return}
-  if(!st){say($('rm'),'참석 · 미정 · 불참 가운데 하나를 골라 주세요.');return}
-  const count=st==='불참'?0:Number($('rc').value);
-  $('rb').disabled=true;say($('rm'),'보내는 중…',true);
-  try{
-    await add('rsvp',{name:str(name),status:str(st),count:{integerValue:String(count)},note:str(note)});
-    say($('rm'),st==='참석'?name+'님, 고맙습니다. 12월 14일 저녁 6시에 뵙겠습니다.':name+'님, 알려 주셔서 고맙습니다.',true);
-    try{localStorage.setItem('rv-rsvp',st)}catch(_){}
-    $('rf').reset();st='';segs.forEach(x=>x.setAttribute('aria-pressed','false'));$('cf').style.display='';
-  }catch(err){say($('rm'),'보내지 못했어요. 잠시 뒤 다시 눌러 주세요.')}
-  $('rb').disabled=false;
-});
+ /* 가상 전시관: 열 때마다 새로 띄우고 닫으면 내림(숨은 3D 가 계속 돌지 않게) */
+ const gal = document.getElementById('gal'); let galFrom = null;
+ const openGallery = (from) => {
+  closeAll(); galFrom = from || null;
+  gal.textContent = '';
+  const f = document.createElement('iframe');
+  f.title = '드러나는 순간 가상 전시관'; f.src = 'gallery/index.html#in'; f.allow = 'fullscreen';
+  gal.appendChild(f); gal.hidden = false; f.focus();
+ };
+ function closeGallery() {
+  if (gal.hidden) return;
+  gal.hidden = true; gal.textContent = '';
+  if (galFrom) { galFrom.focus(); galFrom = null; }
+ }
+ window.addEventListener('message', e => { if (e.origin === location.origin && e.data === 'close-gallery') closeGallery(); });
+ document.querySelectorAll('[data-gallery]').forEach(b => b.addEventListener('click', () => openGallery(b)));
+ const fromHash = () => { const h = location.hash.slice(1); if (sheets.includes(h)) open(h, null); else if (h === 'book') { open('rsvp', null); setTimeout(() => document.getElementById('book').scrollIntoView(), 50); } else if (h === 'gallery') openGallery(null); };
+ window.addEventListener('hashchange', fromHash);
+ fromHash();
 
-/* 방명록 */
-const fmt=t=>{const d=new Date(t);return isNaN(d)?'':(d.getMonth()+1)+'. '+d.getDate()+'. '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')};
-async function load(){
-  const list=$('list');
-  try{
-    const r=await fetch(API+'/guestbook?pageSize=200&orderBy=at%20desc');
-    if(!r.ok) throw new Error(r.status);
-    const j=await r.json(), docs=j.documents||[];
-    list.textContent='';
-    if(!docs.length){const p=document.createElement('p');p.className='empty';p.textContent='아직 남긴 글이 없어요. 첫 글을 남겨 주세요.';list.append(p);return}
-    for(const d of docs){
-      const f=d.fields||{}, n=document.createElement('article'); n.className='note';
-      const b=document.createElement('b'); b.textContent=(f.name&&f.name.stringValue)||'';
-      const tm=document.createElement('time'); tm.textContent=fmt(f.at&&f.at.timestampValue);
-      const p=document.createElement('p'); p.textContent=(f.msg&&f.msg.stringValue)||'';
-      n.append(b,tm,p); list.append(n);
-    }
-  }catch(err){list.textContent='';const p=document.createElement('p');p.className='empty';p.textContent='방명록을 불러오지 못했어요. 새로고침해 주세요.';list.append(p)}
-}
-$('bf').addEventListener('submit',async e=>{
+ const b = document.getElementById('copy'), out = document.getElementById('copied'), a = document.getElementById('addr');
+ b.addEventListener('click', () => {
+  const sel = () => { const r = document.createRange(); r.selectNodeContents(a); const s = getSelection(); s.removeAllRanges(); s.addRange(r); out.textContent = '주소를 골라 두었어요.'; };
+  try { navigator.clipboard.writeText(a.textContent).then(() => { out.textContent = '복사했어요.'; }, sel); } catch (e) { sel(); }
+ });
+
+ /* 참석 체크 · 방명록 — Firebase Firestore(revealing2026) REST. 규칙: rsvp 는 쓰기만(읽기는 콘솔), guestbook 은 읽기 · 쓰기, 고치기 · 지우기는 콘솔만 */
+ const P = 'projects/revealing2026/databases/(default)/documents';
+ const API = 'https://firestore.googleapis.com/v1/' + P;
+ const $ = id => document.getElementById(id);
+ const rid = () => { const u = new Uint8Array(12); crypto.getRandomValues(u); return Array.from(u, x => x.toString(36).padStart(2, '0')).join('').slice(0, 20); };
+ const str = s => ({ stringValue: s });
+ const add = async (col, fields) => {
+  const body = { writes: [{ update: { name: P + '/' + col + '/' + rid(), fields }, currentDocument: { exists: false },
+   updateTransforms: [{ fieldPath: 'at', setToServerValue: 'REQUEST_TIME' }] }] };
+  const r = await fetch(API + ':commit', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  if (!r.ok) throw new Error(r.status);
+ };
+ const say = (el, t, ok) => { el.textContent = t; el.className = 'msg ' + (ok ? 'ok' : 'err'); };
+
+ let st = '';
+ const segs = [...document.querySelectorAll('.seg button')];
+ segs.forEach(x => x.addEventListener('click', () => { st = x.dataset.v; segs.forEach(y => y.setAttribute('aria-pressed', y === x)); $('cf').hidden = st === '불참'; }));
+ $('rf').addEventListener('submit', async e => {
   e.preventDefault();
-  const name=$('bn').value.trim(), msg=$('bt').value.trim();
-  if(!name||!msg){say($('bm'),'이름과 남길 말을 모두 적어 주세요.');return}
-  $('bb').disabled=true;say($('bm'),'남기는 중…',true);
-  try{await add('guestbook',{name:str(name),msg:str(msg)});$('bf').reset();say($('bm'),'고맙습니다. 방명록에 남겼어요.',true);await load()}
-  catch(err){say($('bm'),'남기지 못했어요. 잠시 뒤 다시 눌러 주세요.')}
-  $('bb').disabled=false;
-});
-load();
+  const name = $('rn').value.trim(), note = $('rt').value.trim();
+  if (!name) { say($('rm'), '이름을 적어 주세요.'); $('rn').focus(); return; }
+  if (!st) { say($('rm'), '참석 · 미정 · 불참 가운데 하나를 골라 주세요.'); return; }
+  const count = st === '불참' ? 0 : Number($('rc').value);
+  $('rb').disabled = true; say($('rm'), '보내는 중…', true);
+  try {
+   await add('rsvp', { name: str(name), status: str(st), count: { integerValue: String(count) }, note: str(note) });
+   say($('rm'), st === '참석' ? name + '님, 고맙습니다. 12월 14일 저녁 6시에 뵙겠습니다.' : name + '님, 알려 주셔서 고맙습니다.', true);
+   $('rf').reset(); st = ''; segs.forEach(y => y.setAttribute('aria-pressed', 'false')); $('cf').hidden = false;
+  } catch (err) { say($('rm'), '보내지 못했어요. 잠시 뒤 다시 눌러 주세요.'); }
+  $('rb').disabled = false;
+ });
+
+ const fmt = t => { const d = new Date(t); return isNaN(d) ? '' : (d.getMonth() + 1) + '. ' + d.getDate() + '. ' + String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'); };
+ const empty = t => { const p = document.createElement('p'); p.className = 'empty'; p.textContent = t; return p; };
+ async function loadBook() {
+  const list = $('list');
+  try {
+   const r = await fetch(API + '/guestbook?pageSize=200&orderBy=at%20desc');
+   if (!r.ok) throw new Error(r.status);
+   const docs = (await r.json()).documents || [];
+   list.textContent = '';
+   if (!docs.length) { list.append(empty('아직 남긴 글이 없어요. 첫 글을 남겨 주세요.')); return; }
+   for (const d of docs) {
+    const f = d.fields || {}, n = document.createElement('article'); n.className = 'entry';
+    const nb = document.createElement('b'); nb.textContent = (f.name && f.name.stringValue) || '';
+    const tm = document.createElement('time'); tm.textContent = fmt(f.at && f.at.timestampValue);
+    const p = document.createElement('p'); p.textContent = (f.msg && f.msg.stringValue) || '';
+    n.append(nb, tm, p); list.append(n);
+   }
+  } catch (err) { list.textContent = ''; list.append(empty('방명록을 불러오지 못했어요. 새로고침해 주세요.')); }
+ }
+ $('bf').addEventListener('submit', async e => {
+  e.preventDefault();
+  const name = $('bn').value.trim(), msg = $('bt').value.trim();
+  if (!name || !msg) { say($('bm'), '이름과 남길 말을 모두 적어 주세요.'); return; }
+  $('bb').disabled = true; say($('bm'), '남기는 중…', true);
+  try { await add('guestbook', { name: str(name), msg: str(msg) }); $('bf').reset(); say($('bm'), '고맙습니다. 방명록에 남겼어요.', true); await loadBook(); }
+  catch (err) { say($('bm'), '남기지 못했어요. 잠시 뒤 다시 눌러 주세요.'); }
+  $('bb').disabled = false;
+ });
 }
 </script>
 </body>
