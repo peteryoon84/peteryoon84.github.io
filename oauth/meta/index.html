@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>YJH Multipost — 로그인 이어가기</title>
+</head>
+<body style="font:16px/1.6 -apple-system,system-ui,sans-serif;padding:32px;color:#333">
+<p>작가 PC 의 SNS 프로그램으로 돌아가는 중…</p>
+<script>
+// 메타 로그인(https 만 허용)에서 돌아온 결과를 같은 컴퓨터의 프로그램(http://localhost:47825)으로 넘긴다.
+// 코드는 앱 시크릿 없이는 쓸 수 없고, 여기서는 아무 데도 저장하지 않는다.
+(function () {
+  var q = location.search;
+  if (/[?&](code|error)=/.test(q)) location.replace('http://localhost:47825/oauth/meta' + q);
+  else document.body.innerHTML = '<p>여기는 작가 개인 도구의 로그인 중계 쪽이에요. 할 일이 없어요.</p>';
+})();
+</script>
+</body>
+</html>
