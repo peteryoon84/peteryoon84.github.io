@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>초대 · 윤정호 개인전 《드러나는 순간》</title>
+<meta name="description" content="2026. 12. 14 – 2027. 1. 13 · 갤러리 리즈민(대구 수성구 세진로 45-2) · Opening Reception 12. 14 (월) 18:00">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://peteryoon84.github.io/invite/">
+<meta property="og:title" content="윤정호 개인전 《드러나는 순간》 초대">
+<meta property="og:description" content="2026. 12. 14 – 2027. 1. 13 · 갤러리 리즈민 · Opening Reception 12. 14 (월) 18:00 · 참석 여부를 알려 주세요">
+<meta property="og:image" content="https://peteryoon84.github.io/invite/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE  정중하고 담백한 개인전 초대장 — 엽서 한 장을 손에 든 느낌
+   IDEA   인쇄된 엽서: 검은 띠 위 흰 글, 타일 줄눈 바탕
+   PICTURE 엽서 앞면 그림이 첫 화면의 주인공
+   COLOUR 줄눈 회녹(#dfe5e1) 바탕 · 먹색 띠(#111) · 산호 타일(#e0645a) 한 점 · 제목만 청록/자홍 어긋남
+   TYPE/LAYOUT Noto Sans KR 넷 크기 · 첫 화면 그림+정보 두 칸, 600px 아래 한 줄 */
+:root{color-scheme:light dark;--bg:light-dark(#dfe5e1,#141615);--ink:light-dark(#151515,#ecebe6);--sub:light-dark(#4b524e,#a9aeab);--band:#111;--on:#F4F1EA;--coral:#e0645a;--line:light-dark(#c4ccc7,#2b2f2d);--card:light-dark(#eef1ee,#1c1f1d)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;
+ background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:160px 160px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,16px)}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(28px,6vw,72px) 0}
+.card{width:100%;height:auto;display:block;box-shadow:0 18px 40px rgba(0,0,0,.28),0 2px 6px rgba(0,0,0,.2);transform:rotate(-1.2deg)}
+.tags{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.tag{background:var(--band);color:var(--on);padding:.18em .55em;line-height:1.35;display:inline-block}
+.t1{font-size:clamp(40px,7vw,64px);font-weight:800;letter-spacing:-.01em;text-shadow:-3px 0 #00C8DC,3px 0 #F028B4;padding:.1em .35em}
+.t2{font-size:clamp(17px,2.2vw,20px)}
+.t3{font-size:16px}
+.rec{margin-top:18px;border-left:6px solid var(--coral);padding:6px 0 6px 16px}
+.rec small{display:block;color:var(--coral);font-weight:700;font-size:15px;letter-spacing:.02em}
+.rec b{display:block;font-size:clamp(30px,4.6vw,44px);font-weight:800;line-height:1.15;white-space:nowrap}
+.rec span{color:var(--sub);font-size:15px}
+.lead{margin:22px 0 0;color:var(--sub);max-width:34em}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;margin-top:20px;padding:0 22px;background:var(--coral);color:#fff;font-weight:700;text-decoration:none;border-radius:2px}
+section{padding:clamp(28px,5vw,56px) 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(24px,3.4vw,32px);line-height:1.15;margin:0 0 6px;font-weight:800}
+.hint{color:var(--sub);margin:0 0 22px}
+.panel{background:var(--card);padding:clamp(18px,3vw,32px);max-width:640px;box-shadow:0 1px 0 var(--line)}
+label{display:block;font-weight:700;font-size:15px;margin:0 0 6px}
+.field{margin-bottom:18px}
+input,textarea,select{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);background:light-dark(#fff,#111312);color:var(--ink);border-radius:2px}
+textarea{min-height:96px;resize:vertical}
+input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #00C8DC;outline-offset:2px}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.seg button{min-height:48px;font:inherit;font-weight:700;border:1.5px solid var(--line);background:light-dark(#fff,#111312);color:var(--ink);cursor:pointer;border-radius:2px}
+.seg button[aria-pressed=true]{background:var(--band);color:var(--on);border-color:var(--band)}
+.submit{min-height:50px;width:100%;font:inherit;font-weight:800;font-size:17px;background:var(--band);color:var(--on);border:0;cursor:pointer;border-radius:2px}
+.submit:disabled{opacity:.55;cursor:wait}
+.msg{margin:14px 0 0;font-weight:700;min-height:1.6em}
+.msg.ok{color:light-dark(#1f7a4d,#6fd3a0)}.msg.err{color:var(--coral)}
+.map{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(18px,4vw,40px);align-items:start}
+.map img{width:100%;height:auto;display:block;background:#fff}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+dl{margin:0}dt{font-weight:700;margin-top:12px}dd{margin:2px 0 0;color:var(--sub)}
+.book{display:grid;gap:12px;margin-top:22px;max-width:640px}
+.note{background:var(--card);padding:14px 16px;border-left:4px solid var(--band)}
+.note b{font-weight:800}.note time{color:var(--sub);font-size:13px;margin-left:8px;white-space:nowrap}
+.note p{margin:4px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.empty{color:var(--sub)}
+footer{padding:36px 0 56px;color:var(--sub);font-size:14px;border-top:1px solid var(--line)}
+footer a{color:var(--ink)}
+@media(max-width:700px){.hero,.map{grid-template-columns:minmax(0,1fr)}.card{max-width:420px;margin:0 auto;transform:none}}
+@media(prefers-reduced-motion:no-preference){.card{transition:transform .6s ease}.card:hover{transform:rotate(0)}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <img class="card" src="card.jpg" width="900" height="1320" alt="《드러나는 순간》 엽서 앞면 — 붉은 타일 바닥 위로 물이 흘러 줄눈이 휘어 보이는 그림">
+    <div>
+      <div class="tags">
+        <span class="tag t3">윤정호 개인전 · YOON Jungho</span>
+        <h1 class="tag t1" style="margin:0">드러나는 순간</h1>
+        <span class="tag t2">The Moment of Revealing</span>
+        <span class="tag t2">2026. 12. 14 (월) – 2027. 1. 13 (수) · 11:00 – 18:00</span>
+        <span class="tag t3">갤러리 리즈민 · 대구 수성구 세진로 45-2 1층</span>
+      </div>
+      <div class="rec">
+        <small>Opening Reception</small>
+        <b>12. 14 (월) 오후 6시</b>
+        <span>전시 첫날 저녁, 갤러리 리즈민</span>
+      </div>
+      <p class="lead">물과 빛, 막 사이에서 무언가가 드러나는 순간들을 모았습니다. 첫날 저녁 오프닝에 오셔서 함께 봐 주시면 큰 힘이 되겠습니다.</p>
+      <a class="cta" href="#rsvp">참석 여부 알려 주기</a>
+    </div>
+  </header>
+
+  <section id="rsvp">
+    <h2>오프닝 참석 여부</h2>
+    <p class="hint">12월 14일(월) 오후 6시 리셉션 준비를 위해 알려 주세요. 남기신 내용은 작가만 봅니다.</p>
+    <form class="panel" id="rf" novalidate>
+      <div class="field"><label for="rn">이름</label><input id="rn" maxlength="40" autocomplete="name" required placeholder="예: 홍길동"></div>
+      <div class="field"><label id="rsl">참석하시나요?</label>
+        <div class="seg" role="group" aria-labelledby="rsl">
+          <button type="button" data-v="참석" aria-pressed="false">참석</button>
+          <button type="button" data-v="미정" aria-pressed="false">미정</button>
+          <button type="button" data-v="불참" aria-pressed="false">불참</button>
+        </div></div>
+      <div class="field" id="cf"><label for="rc">오시는 인원 (본인 포함)</label>
+        <select id="rc"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></div>
+      <div class="field"><label for="rt">작가에게 한마디 (선택)</label><textarea id="rt" maxlength="300" placeholder="예: 조금 늦게 도착해요"></textarea></div>
+      <button class="submit" id="rb">보내기</button>
+      <p class="msg" id="rm" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section id="map">
+    <h2>오시는 길</h2>
+    <p class="hint">대구 수성구 세진로 45-2 1층 · 갤러리 리즈민</p>
+    <div class="map">
+      <img src="map.jpg" width="1000" height="625" alt="약도 — 지하철 2호선 수성구청역 4번 출구와 만촌역 1번 출구 사이, 세진로 위 갤러리 리즈민">
+      <div>
+        <dl>
+          <dt>지하철</dt><dd>2호선 수성구청역 4번 출구 또는 만촌역 1번 출구에서 걸어서</dd>
+          <dt>관람</dt><dd>2026. 12. 14 (월) – 2027. 1. 13 (수) · 11:00 – 18:00</dd>
+          <dt>오프닝</dt><dd>12. 14 (월) 18:00</dd>
+        </dl>
+        <div class="links">
+          <a href="https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%20%EC%88%98%EC%84%B1%EA%B5%AC%20%EC%84%B8%EC%A7%84%EB%A1%9C%2045-2">네이버 지도</a>
+          <a href="https://map.kakao.com/link/search/%EB%8C%80%EA%B5%AC%20%EC%88%98%EC%84%B1%EA%B5%AC%20%EC%84%B8%EC%A7%84%EB%A1%9C%2045-2">카카오맵</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book">
+    <h2>방명록</h2>
+    <p class="hint">축하의 말이나 전시를 보신 느낌을 남겨 주세요. 누구나 볼 수 있습니다.</p>
+    <form class="panel" id="bf" novalidate>
+      <div class="field"><label for="bn">이름</label><input id="bn" maxlength="30" autocomplete="name" required></div>
+      <div class="field"><label for="bt">남길 말</label><textarea id="bt" maxlength="500" required></textarea></div>
+      <button class="submit" id="bb">남기기</button>
+      <p class="msg" id="bm" role="status" aria-live="polite"></p>
+    </form>
+    <div class="book" id="list"><p class="empty">방명록을 불러오는 중…</p></div>
+  </section>
+</main>
+<footer class="wrap">
+  <a href="https://peteryoon84.github.io/#w/revealing2026">하이라이트 영상 보기</a> · 윤정호 YOON Jungho · Gallery 리즈민
+</footer>
+<script>
+{
+const P='projects/revealing2026/databases/(default)/documents';
+const API='https://firestore.googleapis.com/v1/'+P;
+const $=id=>document.getElementById(id);
+const rid=()=>{const a=new Uint8Array(12);crypto.getRandomValues(a);return Array.from(a,b=>b.toString(36).padStart(2,'0')).join('').slice(0,20)};
+const str=s=>({stringValue:s});
+async function add(col,fields){
+  const body={writes:[{update:{name:P+'/'+col+'/'+rid(),fields},currentDocument:{exists:false},
+    updateTransforms:[{fieldPath:'at',setToServerValue:'REQUEST_TIME'}]}]};
+  const r=await fetch(API+':commit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+  if(!r.ok) throw new Error(r.status);
+}
+const say=(el,t,ok)=>{el.textContent=t;el.className='msg '+(ok?'ok':'err')};
+
+/* 참석 체크 */
+let st='';
+const segs=[...document.querySelectorAll('.seg button')];
+segs.forEach(b=>b.addEventListener('click',()=>{st=b.dataset.v;segs.forEach(x=>x.setAttribute('aria-pressed',x===b));$('cf').style.display=st==='불참'?'none':''}));
+$('rf').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const name=$('rn').value.trim(), note=$('rt').value.trim();
+  if(!name){say($('rm'),'이름을 적어 주세요.');$('rn').focus();return}
+  if(!st){say($('rm'),'참석 · 미정 · 불참 가운데 하나를 골라 주세요.');return}
+  const count=st==='불참'?0:Number($('rc').value);
+  $('rb').disabled=true;say($('rm'),'보내는 중…',true);
+  try{
+    await add('rsvp',{name:str(name),status:str(st),count:{integerValue:String(count)},note:str(note)});
+    say($('rm'),st==='참석'?name+'님, 고맙습니다. 12월 14일 저녁 6시에 뵙겠습니다.':name+'님, 알려 주셔서 고맙습니다.',true);
+    try{localStorage.setItem('rv-rsvp',st)}catch(_){}
+    $('rf').reset();st='';segs.forEach(x=>x.setAttribute('aria-pressed','false'));$('cf').style.display='';
+  }catch(err){say($('rm'),'보내지 못했어요. 잠시 뒤 다시 눌러 주세요.')}
+  $('rb').disabled=false;
+});
+
+/* 방명록 */
+const fmt=t=>{const d=new Date(t);return isNaN(d)?'':(d.getMonth()+1)+'. '+d.getDate()+'. '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')};
+async function load(){
+  const list=$('list');
+  try{
+    const r=await fetch(API+'/guestbook?pageSize=200&orderBy=at%20desc');
+    if(!r.ok) throw new Error(r.status);
+    const j=await r.json(), docs=j.documents||[];
+    list.textContent='';
+    if(!docs.length){const p=document.createElement('p');p.className='empty';p.textContent='아직 남긴 글이 없어요. 첫 글을 남겨 주세요.';list.append(p);return}
+    for(const d of docs){
+      const f=d.fields||{}, n=document.createElement('article'); n.className='note';
+      const b=document.createElement('b'); b.textContent=(f.name&&f.name.stringValue)||'';
+      const tm=document.createElement('time'); tm.textContent=fmt(f.at&&f.at.timestampValue);
+      const p=document.createElement('p'); p.textContent=(f.msg&&f.msg.stringValue)||'';
+      n.append(b,tm,p); list.append(n);
+    }
+  }catch(err){list.textContent='';const p=document.createElement('p');p.className='empty';p.textContent='방명록을 불러오지 못했어요. 새로고침해 주세요.';list.append(p)}
+}
+$('bf').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const name=$('bn').value.trim(), msg=$('bt').value.trim();
+  if(!name||!msg){say($('bm'),'이름과 남길 말을 모두 적어 주세요.');return}
+  $('bb').disabled=true;say($('bm'),'남기는 중…',true);
+  try{await add('guestbook',{name:str(name),msg:str(msg)});$('bf').reset();say($('bm'),'고맙습니다. 방명록에 남겼어요.',true);await load()}
+  catch(err){say($('bm'),'남기지 못했어요. 잠시 뒤 다시 눌러 주세요.')}
+  $('bb').disabled=false;
+});
+load();
+}
+</script>
+</body>
+</html>
